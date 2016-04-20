@@ -1,3 +1,3 @@
 Welcome to the MetricTime wiki!
 
-**Want to see how MetricTime works? [Click Here!](https://github.com/DeveloperACE/MetricTime/wiki/The-MetricTime-Concept)**
+Click on the links to the right for articles about how MetricTime works and how to sell the prank.
