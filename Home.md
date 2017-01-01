@@ -1,3 +1,3 @@
-Welcome to the MetricTime wiki!
+#Welcome to the MetricTime Wiki!
 
-Click on the links to the right for articles about how MetricTime works and how to sell the prank.
+Please use the navigation on the right to find the information you are looking for!
